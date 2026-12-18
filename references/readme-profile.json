@@ -1,0 +1,124 @@
+{
+  "skill_description": "XXD Panel 484｜Colour-Shift Blocks: keeps the photo above and rebuilds its subject and objects as Bauhaus geometry on pure white. Circles, semicircles, triangles and rectangles interlock into a row of pictographic modules in outlineless hard-edge flat colour, shifting hues at overlaps with nested dots. Vivid high-key hues follow the photo with bold warm-cool contrast and crisp black anchors. Flush along a horizontal axis, the small central cluster leaves wide bare margins. One tiny vertical book-spine label sits flush on the right, naming an object, action or place in any language, Chinese in simplified characters, no platitudes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-484 or asks for Bauhaus geometric modules or overlapping colour-shift blocks from a photo.",
+  "short_description": "叠色拼块：把照片主体和物件拆成纯白底上齐底嵌合的包豪斯叠色几何块",
+  "zh-CN": {
+    "name": "叠色拼块",
+    "tagline": "把照片主体和物件拆成纯白底上齐底嵌合的包豪斯几何块，相交处自动换色。",
+    "look": "上半留着原照片的真实摄影风貌，光线、质感、人物和物件都还是拍摄时的样子。下半换成纯白底上的包豪斯几何图形：照片里的主体和物件被拆解概括为圆、半圆、三角和矩形，无缝嵌成齐底的一排象形模块，全用无轮廓的硬边平涂，靠几何切割、相交叠色和嵌套圆点显出形体，色块交切的地方会自然换色。颜色随原照片变化，整体锁在高调鲜亮的基调里，冷暖对比鲜明，再用浓黑稳住重心，洁净通透，显得明朗、雀跃又俏皮。整组模块沿水平中轴齐底排开、重心均衡，收成只占下半中央的一小簇，空白明显多于图文，四周页边距宽、不碰画边，空白里不加任何装饰；只在模块右旁紧贴着竖排微字展签标题，取照片里的物件、动作或地点，不写感悟，语种不限，用到中文时一律写简体，字像书脊上的字一样随照片情绪微调。",
+    "traits": [
+      "纯白底包豪斯几何",
+      "无轮廓硬边平涂",
+      "相交叠色与嵌套圆点",
+      "水平中轴齐底小簇",
+      "右旁竖排书脊微字"
+    ],
+    "good": [
+      "轮廓利落、部件清楚的主体与小物：盆栽植物、戴帽子的小狗、台灯、自行车",
+      "成排或成对出现的生活物件：几根彩色冰棒、一排陶杯、圆桌与两把椅子",
+      "色彩明快、几何感强的建筑或开阔场景：彩条墙面、海边风筝、花田里跃起的人",
+      "姿态和动作清楚的明朗瞬间：骑车、滑板、撑伞走过、窗台上的猫"
+    ],
+    "poor": [
+      "满是细密纹样、复杂机械或密密麻麻人群的照片，拆成基本几何块后认不出细节",
+      "想要写实还原、柔和渐变、描黑轮廓，或留住手绘纸纹质感的需求",
+      "想要暗色调、低饱和灰蒙蒙的气氛，或把图形铺满整张画面的需求",
+      "想在空白处加装饰框线、写长段感悟，或中文改用繁体字的需求"
+    ]
+  },
+  "en": {
+    "name": "Colour-Shift Blocks",
+    "tagline": "Turns the photo into a compact row of Bauhaus blocks on pure white that shift colour where they overlap.",
+    "look": "The upper half keeps the photograph as it was taken, with its real light, texture, people and objects intact. The lower half becomes a Bauhaus geometric graphic on a pure white ground: the subject and objects are distilled into circles, semicircles, triangles and rectangles seamlessly interlocked into a flush row of pictographic modules, painted in outlineless hard-edge flat colour, sliced so overlapping shapes switch hues at intersections and take shape through nested dots. Colours follow the photograph in a high-key vivid key with bold warm-cool contrast anchored by crisp black accents, clean and luminous, giving a bright, buoyant, playful feel. Aligned flush along a horizontal central axis with balanced weight, the whole group gathers into a compact cluster occupying only a small central patch of the lower half, leaving far more empty space than content, wide margins on every side, nothing touching the edges and no added decoration; only a tiny vertical exhibition-label title sits flush beside the right end of the modules, like crisp book-spine lettering tuned to the photo's mood, naming an object, action or place in any language, in simplified characters when Chinese is used, with no platitudes.",
+    "traits": [
+      "Bauhaus geometry on pure white",
+      "Outlineless hard-edge flat colour",
+      "Overlapping colour-shifts and nested dots",
+      "Flush horizontal axis cluster",
+      "Tiny vertical book-spine label"
+    ],
+    "good": [
+      "Subjects and small objects with clean outlines and clear parts: a potted plant, a dog in a hat, a lamp, a bicycle",
+      "Everyday items arranged in a row or pair: colourful popsicles, a row of ceramic mugs, a round table and two chairs",
+      "Bright, cleanly shaped architecture or open scenes: a striped facade, a kite over a beach, someone jumping in a flower field",
+      "Lively everyday moments with a readable pose or action: cycling, skateboarding, walking with an umbrella, a cat on a sill"
+    ],
+    "poor": [
+      "Photos packed with intricate patterns, complex machinery or dense crowds that lose recognition once reduced to basic shapes",
+      "Requests for photographic realism, soft gradients, drawn outlines or hand-painted paper grain",
+      "Requests for a dark, muted, moody tone, or for the graphic to fill the whole page",
+      "Requests for decorative frames in the empty space, sentimental captions, or traditional Chinese characters"
+    ]
+  },
+  "ja": {
+    "name": "色重ねのブロック",
+    "tagline": "写真の主体と物を純白の地のバウハウス幾何ブロックに組み、重なりで色を替えます。",
+    "look": "上半分は撮られたままの写真で、光や質感、人や物もそのまま残ります。下半分は純白の地に描くバウハウスの幾何グラフィックになり、写真の主体と物を円・半円・三角・長方形へと整理し、輪郭線のない硬い縁の平塗りで横並びの絵文字モジュールへ隙間なく組み上げ、幾何学的な切り分けと重なりで交差する面の色を切り替え、入れ子の丸点で形を立たせます。色は写真に合わせて変わり、ハイキーで鮮やかな調子に保ったまま暖色と寒色を強く対比させ、濃い黒で要所を締めることで、澄んで軽やか、弾むような遊び心が出ます。モジュール全体は水平の中軸に沿って底を揃え、重心を均して下半分の中央に小さくまとめ、余白を絵や文字よりずっと広くとって周囲の縁にも触れさせず空白には飾りを足さず、モジュールのすぐ右脇にだけ本の背文字のように写真の気分へ合わせた極小の縦書き展示ラベルを寄り添わせ、写真の中の物・動作・場所だけを記して感想は書かず、言語は自由で中国語を使う場合は簡体字にします。",
+    "traits": [
+      "純白地のバウハウス幾何",
+      "輪郭のない硬い平塗り",
+      "重なり変色と入れ子の丸点",
+      "水平中軸に揃う小さな塊",
+      "右脇の縦書き背文字ラベル"
+    ],
+    "good": [
+      "輪郭とパーツがはっきりした主体や小物：鉢植えの植物、帽子をかぶった犬、ランプ、自転車",
+      "並んだり対になったりする日用品：カラフルなアイスキャンディー、並んだマグカップ、丸テーブルと二脚の椅子",
+      "色が鮮やかで形の明快な建物や開けた場面：縞模様の壁面、海辺の凧、花畑で跳ねる人",
+      "姿勢や動きがひと目で伝わる明るい瞬間：サイクリング、スケートボード、傘をさして歩く姿、窓辺の猫"
+    ],
+    "poor": [
+      "細かな模様、複雑な機械、密集した群衆の写真（基本図形に分解すると見分けにくくなります）",
+      "写実的な再現、柔らかなグラデーション、輪郭線、手描きの紙質を求める場合",
+      "暗い色調やくすんだ落ち着いた雰囲気、あるいは画面いっぱいに広げたい場合",
+      "余白に飾り枠を足したい、感想の文章を書きたい、中国語を繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "색겹침 블록",
+    "tagline": "사진 속 주체와 사물을 순백 바탕의 바우하우스 기하 블록으로 맞춰 겹친 자리마다 색을 바꿉니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라 빛과 질감, 사람과 사물이 원래 모습대로 남습니다. 아래쪽은 순백 바탕 위의 바우하우스 기하 그래픽으로 바뀌어, 사진의 주체와 사물을 원·반원·삼각형·직사각형으로 간추려 윤곽선 없는 단단한 평칠로 빈틈없이 맞물린 상형 모듈 줄로 짜고, 기하학적 분할과 겹침으로 면이 교차하는 곳마다 색을 바꾸며 중첩된 둥근 점으로 형태를 드러냅니다. 색상은 사진을 따라 바뀌되 밝고 선명한 하이키 톤을 유지하면서 난색과 한색을 강하게 대비시키고 짙은 검정으로 중심을 잡아, 맑고 투명하며 명랑하고 재치 있는 분위기를 전합니다. 모듈 전체는 가로 중심축을 따라 바닥선을 맞춰 무게를 고르게 두고 아래쪽 한가운데의 작은 무리로 모아 그림과 글보다 여백을 훨씬 넓게 남기며, 둘레 여백을 넉넉히 두어 가장자리에 닿지 않고 빈 공간에는 어떤 장식도 넣지 않은 채, 모듈 바로 오른쪽에만 책등 글씨처럼 사진 분위기에 맞춘 아주 작은 세로 전시 라벨 제목을 바짝 붙여 사진 속 사물·동작·장소만 적고 감상은 쓰지 않으며, 언어는 가리지 않고 중국어를 쓸 때는 간체로 적습니다.",
+    "traits": [
+      "순백 바탕 바우하우스 기하",
+      "윤곽 없는 단단한 평칠",
+      "교차 색겹침과 중첩된 둥근 점",
+      "가로축 바닥 정렬 작은 무리",
+      "오른쪽 세로 책등 미세 라벨"
+    ],
+    "good": [
+      "윤곽과 부분이 또렷한 주체나 소품: 화분 식물, 모자 쓴 강아지, 조명, 자전거",
+      "나란히 놓이거나 짝을 이룬 일상 사물: 알록달록한 아이스바, 줄지어 놓인 컵, 원형 식탁과 의자 두 개",
+      "색이 밝고 형태가 깔끔한 건축이나 트인 장면: 줄무늬 외벽, 바닷가 연, 꽃밭에서 뛰어오르는 사람",
+      "자세와 동작이 한눈에 읽히는 경쾌한 순간: 자전거 타기, 스케이트보드, 우산 쓰고 걷기, 창가의 고양이"
+    ],
+    "poor": [
+      "세밀한 무늬, 복잡한 기계, 빽빽한 인파가 담긴 사진(기본 도형으로 나누면 알아보기 어렵습니다)",
+      "사실적인 묘사, 부드러운 그라데이션, 윤곽선, 손그림 종이 질감을 원하는 경우",
+      "어둡고 채도 낮은 차분한 색감이나 화면을 가득 채우는 구도를 원하는 경우",
+      "여백에 장식 테두리를 넣거나, 감상 문구를 쓰거나, 중국어를 번체로 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "كتل الألوان المتداخلة",
+    "tagline": "يحوّل الصورة إلى صفّ صغير من كتل باوهاوس الهندسية على بياض ناصع، يتبدّل لونها عند التقاطع.",
+    "look": "يبقى النصف العلوي الصورةَ الفوتوغرافية كما التُقطت، بضوئها وملمسها وأشخاصها وأشيائها. يصير النصف السفلي رسماً هندسياً بأسلوب باوهاوس على أرضية بيضاء ناصعة: يُختزل العنصر والأشياء إلى دوائر وأنصاف دوائر ومثلثات ومستطيلات تتعشق بلا فواصل في صفّ من وحدات تصويرية، بتلوين مسطّح قاطع الحواف بلا خطوط محيط، مع تقطيع هندسي وتداخل لوني يبدّل الألوان عند التقاطعات ويُبرز الأشكال عبر نقاط دائرية متداخلة. تتبع الدرجات اللونية صورتك ضمن مفتاح ساطع زاهٍ، بتباين قوي بين الدافئ والبارد تثبّته لمسات سوداء واضحة، صافية ومضيئة، تمنح إحساساً مشرقاً مرحاً خفيف الروح. تصطف الوحدات محاذيةً خطاً سفلياً على محور أفقي متوازن الثقل، وتنكمش في تجمّع صغير وسط النصف السفلي، فيغلب الفراغ بوضوح على الرسم والنص، مع هوامش عريضة من كل جانب من دون أن يلامس شيء الحواف أو تُضاف أي زخرفة في الفراغ؛ ولا يظهر من الكتابة سوى عنوان صغير عمودي كبطاقة معرض ملاصق للجهة اليمنى من الوحدات، بحروف واضحة تشبه كتابة كعب الكتاب وتتماشى مع مزاج الصورة، يستمد اسمه من شيء أو حركة أو مكان في الصورة بلا خواطر وجدانية، وبأي لغة، وتُكتب الصينية إن استُعملت بالحروف المبسّطة.",
+    "traits": [
+      "هندسة باوهاوس على بياض ناصع",
+      "تلوين مسطّح قاطع بلا محيط",
+      "تبدّل الألوان عند التقاطع ونقاط متداخلة",
+      "تجمّع صغير محاذٍ لمحور أفقي",
+      "بطاقة عمودية دقيقة ككتابة كعب الكتاب"
+    ],
+    "good": [
+      "عناصر وأشياء صغيرة بمحيط واضح وأجزاء مميزة: نبتة في أصيص، كلب بقبعة، مصباح، دراجة",
+      "أغراض يومية مرتّبة في صف أو أزواج: مثلجات ملوّنة، صفّ أكواب خزفية، طاولة دائرية وكرسيان",
+      "عمارة مشرقة بسيطة الأشكال أو مشاهد مفتوحة: واجهة مخططة، طائرة ورقية فوق شاطئ، شخص يقفز في حقل زهور",
+      "لحظات يومية حيوية بوضعية أو حركة مفهومة فوراً: ركوب الدراجة، التزلج باللوح، المشي بمظلة، قطة على حافة نافذة"
+    ],
+    "poor": [
+      "صور مزدحمة بزخارف دقيقة أو آلات معقدة أو حشود كثيفة يصعب تمييزها بعد اختزالها إلى أشكال أساسية",
+      "طلب واقعية فوتوغرافية أو تدرجات ناعمة أو خطوط محيط مرسومة أو ملمس ورق يدوي",
+      "طلب ألوان داكنة أو باهتة كئيبة، أو ملء المساحة السفلية بالرسم كله",
+      "طلب إطارات زخرفية في الفراغ، أو عبارات وجدانية، أو كتابة صينية بالحروف التقليدية"
+    ]
+  }
+}
