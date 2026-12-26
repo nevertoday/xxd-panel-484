@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 484"
-  short_description: "叠色拼块：把照片主体和物件拆成纯白底上齐底嵌合的包豪斯叠色几何块"
+  short_description: "齐底鲜色块·包豪斯几何·美术馆展牌：把照片主体和物件拆成纯白底上齐底嵌合的包豪斯叠色几何块"
   default_prompt: "Use $xxd-panel-484 to turn my photo into Colour-Shift Blocks artwork."

@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 484｜Colour-Shift Blocks: keeps the photo above and rebuilds its subject and objects as Bauhaus geometry on pure white. Circles, semicircles, triangles and rectangles interlock into a row of pictographic modules in outlineless hard-edge flat colour, shifting hues at overlaps with nested dots. Vivid high-key hues follow the photo with bold warm-cool contrast and crisp black anchors. Flush along a horizontal axis, the small central cluster leaves wide bare margins. One tiny vertical book-spine label sits flush on the right, naming an object, action or place in any language, Chinese in simplified characters, no platitudes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-484 or asks for Bauhaus geometric modules or overlapping colour-shift blocks from a photo.",
-  "short_description": "叠色拼块：把照片主体和物件拆成纯白底上齐底嵌合的包豪斯叠色几何块",
+  "short_description": "齐底鲜色块·包豪斯几何·美术馆展牌：把照片主体和物件拆成纯白底上齐底嵌合的包豪斯叠色几何块",
   "zh-CN": {
-    "name": "叠色拼块",
+    "name": "齐底鲜色块·包豪斯几何·美术馆展牌",
+    "old_name": "叠色拼块",
+    "open": "咔嗒几声，圆、半圆和三角咬成一小排亮色块，齐底停在纯白中央，右旁贴一竖行小字。",
+    "points": [
+      {
+        "title": "睡莲叶成了张嘴吃豆人",
+        "text": "睡莲池那张把深黑水面收进底部夹缝，暗绿叶子换成带三角缺口的亮绿圆片，左边两片还各点一颗深绿和明黄圆点。凭着这缺口和圆点，铺在池里的睡莲叶直接变成了张大嘴的吃豆人。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "涂鸦删光偏留小白耳机",
+        "text": "夹滑板的男生那张，滑板涂鸦全删光，大片灰蓝天空缩成浅蓝半圆拼亮黄，冷清街拍变成明快积木人；偏偏橙色耳朵上留着带柄小白耳机，这一小点白一跳出来，脸再简也照样像个活人。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "把所有色块挤成小小一簇紧咬在中央，底边拉齐，相交的地方顺手换色；外围让出极宽的纯白，什么装饰都不加，全靠中央这团紧凑色块压住阵脚。",
+    "trick_prompt": "纯白底包豪斯几何图，主体拆成圆、半圆、三角和矩形，无轮廓硬边平涂、相交换色；齐底收成中央一小簇，四周大空白无装饰，右旁竖排小字标题。",
+    "when": "色彩鲜明、特征清楚的照片：蓝窗白墙、成排的水鸟、跑来的小狗，或满池睡莲。",
     "tagline": "把照片主体和物件拆成纯白底上齐底嵌合的包豪斯几何块，相交处自动换色。",
     "look": "上半留着原照片的真实摄影风貌，光线、质感、人物和物件都还是拍摄时的样子。下半换成纯白底上的包豪斯几何图形：照片里的主体和物件被拆解概括为圆、半圆、三角和矩形，无缝嵌成齐底的一排象形模块，全用无轮廓的硬边平涂，靠几何切割、相交叠色和嵌套圆点显出形体，色块交切的地方会自然换色。颜色随原照片变化，整体锁在高调鲜亮的基调里，冷暖对比鲜明，再用浓黑稳住重心，洁净通透，显得明朗、雀跃又俏皮。整组模块沿水平中轴齐底排开、重心均衡，收成只占下半中央的一小簇，空白明显多于图文，四周页边距宽、不碰画边，空白里不加任何装饰；只在模块右旁紧贴着竖排微字展签标题，取照片里的物件、动作或地点，不写感悟，语种不限，用到中文时一律写简体，字像书脊上的字一样随照片情绪微调。",
     "traits": [
